@@ -6,3 +6,9 @@ id = "ZWlzhPEmCpLd6rkSTL4Ot"
 uri = "file://SecBurninProfiler_patched.zip"
 type = "unspecified"
 title = "SecBurninProfiler_patched.apk (rename to .apk after download)"
+
+[[outputs]]
+id = "cwrIM130NEvXUMvNjH4J_"
+uri = "file://SecBurninProfiler_modified_files.zip"
+type = "unspecified"
+title = "SecBurninProfiler_modified_files.zip"
