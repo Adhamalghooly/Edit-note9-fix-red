@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:id="@id/layout_main" android:layout_width="fill_parent" android:layout_height="fill_parent">
+	<Button android:id="@id/button_Discover" android:layout_width="127.0dip" android:layout_height="78.0dip" android:layout_marginTop="10.0dip" android:text="@string/IDS_BURNIN_BUTTON_DISCOVER" android:layout_alignParentTop="true" android:layout_marginEnd="5.0dip" android:layout_alignParentEnd="true" />
+	<Button android:id="@id/button_Disconnect" android:layout_width="127.0dip" android:layout_height="78.0dip" android:layout_marginTop="10.0dip" android:text="@string/IDS_BURNIN_BUTTON_DISCONNECT" android:layout_alignParentTop="true" android:layout_marginEnd="5.0dip" android:layout_alignParentEnd="true" />
+	<TableLayout android:layout_width="273.0dip" android:layout_height="150.0dip" android:layout_marginTop="10.0dip" android:layout_marginStart="10.0dip">
+		<TableRow android:layout_width="fill_parent" android:layout_height="fill_parent">
+			<TextView android:id="@id/textView" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/IDS_BURNIN_TEXTVIEW_TARGETDEVICE" />
+			<TextView android:id="@id/textView_DeviceName" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/IDS_BURNIN_STATUS_DISCONNECT" />
+		</TableRow>
+		<TableRow android:layout_width="fill_parent" android:layout_height="fill_parent">
+			<TextView android:id="@id/textView2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/IDS_BURNIN_TEXTVIEW_MODELNAME" />
+			<TextView android:id="@id/textView_ModelName" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="" />
+		</TableRow>
+		<TableRow android:layout_width="fill_parent" android:layout_height="fill_parent">
+			<TextView android:id="@id/textView3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/IDS_BURNIN_TEXTVIEW_IMEI" />
+			<TextView android:id="@id/textView_IMEI" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="" />
+		</TableRow>
+		<TableRow android:layout_width="fill_parent" android:layout_height="fill_parent">
+			<TextView android:id="@id/textView4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/IDS_BURNIN_TEXTVIEW_SERIALNUMBER" />
+			<TextView android:id="@id/textView_SerialNumber" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="" />
+		</TableRow>
+		<TableRow android:layout_width="fill_parent" android:layout_height="fill_parent">
+			<TextView android:id="@id/textView_AFCTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/IDS_BURNIN_TEXTVIEW_AFC" />
+			<TextView android:id="@id/textView_AFC" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="" />
+		</TableRow>
+	</TableLayout>
+	<Button android:enabled="true" android:textSize="20.0sp" android:id="@id/button_CaptureStart" android:padding="20.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="132.0dip" android:text="@string/IDS_BURNIN_BUTTON_CAPTURESTART" android:layout_alignParentTop="true" android:layout_centerHorizontal="true" />
+	<Button android:id="@id/buttonLibRawTest" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="198.0dip" android:text="LibRaw Test" android:layout_alignParentTop="true" android:layout_centerHorizontal="true" />
+	<Button android:id="@id/buttonFileSendTest" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="287.0dip" android:text="Compare" android:layout_alignParentTop="true" android:layout_centerHorizontal="true" />
+	<ToggleButton android:enabled="false" android:id="@id/buttonCompare" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="201.0dip" android:textOn="@string/IDS_BURNIN_BUTTON_COMPARE_AFTER" android:textOff="@string/IDS_BURNIN_BUTTON_COMPARE_BEFORE" android:layout_alignParentTop="true" android:layout_centerHorizontal="true" />
+	<Button android:enabled="false" android:id="@id/buttonNext" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="291.0dip" android:text="@string/IDS_BURNIN_BUTTON_NEXT" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+	<TextView android:textSize="18.0sp" android:id="@id/textViewUSB" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="279.0dip" android:text="@string/IDS_BURNIN_TEXTVIEW_USB" android:layout_alignParentTop="true" android:layout_centerHorizontal="true" android:textAlignment="center" />
+</RelativeLayout>

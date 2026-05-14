@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<android.support.constraint.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="fill_parent" android:layout_height="fill_parent">
+	<TableLayout android:id="@id/layout_summary" android:background="#ffffffff" android:layout_width="fill_parent" android:layout_height="678.0dip" android:layout_margin="10.0dip" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent">
+		<TableRow android:layout_width="fill_parent" android:layout_height="fill_parent">
+			<TextView android:id="@id/textView_AFC_255" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/IDS_BURNIN_TEXTVIEW_AFC_255" android:layout_weight="1.0" android:textAlignment="center" />
+			<TextView android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/IDS_BURNIN_TEXTVIEW_BEFORE_255" android:layout_weight="1.0" android:textAlignment="center" />
+			<TextView android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/IDS_BURNIN_TEXTVIEW_AFTER_255" android:layout_weight="1.0" android:textAlignment="center" />
+		</TableRow>
+		<TableRow android:layout_width="fill_parent" android:layout_height="fill_parent">
+			<ImageView android:id="@id/imageViewAFC_255" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="200.0dip" android:scaleType="fitCenter" android:layout_weight="1.0" android:layout_marginStart="30.0dip" android:layout_marginEnd="30.0dip" />
+			<ImageView android:id="@id/imageViewBefore_255" android:layout_width="0.0dip" android:layout_height="200.0dip" android:scaleType="fitCenter" android:layout_weight="1.0" android:layout_marginStart="30.0dip" android:layout_marginEnd="30.0dip" />
+			<ImageView android:id="@id/imageViewAfter_255" android:layout_width="0.0dip" android:layout_height="200.0dip" android:scaleType="fitCenter" android:layout_weight="1.0" android:layout_marginStart="30.0dip" android:layout_marginEnd="30.0dip" />
+		</TableRow>
+		<TableRow android:layout_width="fill_parent" android:layout_height="fill_parent">
+			<TextView android:id="@id/textView_AFC_255_JNDMax" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/IDS_BURNIN_JND_MAX" android:layout_weight="1.0" android:textAlignment="center" />
+			<TextView android:id="@id/textView_Before_255_JNDMax" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/IDS_BURNIN_JND_MAX" android:layout_weight="1.0" android:textAlignment="center" />
+			<TextView android:id="@id/textView_After_255_JNDMax" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/IDS_BURNIN_JND_MAX" android:layout_weight="1.0" android:textAlignment="center" />
+		</TableRow>
+		<TableRow android:layout_width="fill_parent" android:layout_height="fill_parent">
+			<TextView android:id="@id/textView_AFC_255_JND_H" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/IDS_BURNIN_JND_TOTAL_H" android:layout_weight="1.0" android:textAlignment="center" />
+			<TextView android:id="@id/textView_Before_255_JND_H" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/IDS_BURNIN_JND_TOTAL_H" android:layout_weight="1.0" android:textAlignment="center" />
+			<TextView android:id="@id/textView_After_255_JND_H" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/IDS_BURNIN_JND_TOTAL_H" android:layout_weight="1.0" android:textAlignment="center" />
+		</TableRow>
+		<TableRow android:layout_width="fill_parent" android:layout_height="fill_parent">
+			<TextView android:id="@id/textView_AFC_255_JND_V" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/IDS_BURNIN_JND_TOTAL_V" android:layout_weight="1.0" android:textAlignment="center" />
+			<TextView android:id="@id/textView_Before_255_JND_V" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/IDS_BURNIN_JND_TOTAL_V" android:layout_weight="1.0" android:textAlignment="center" />
+			<TextView android:id="@id/textView_After_255_JND_V" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/IDS_BURNIN_JND_TOTAL_V" android:layout_weight="1.0" android:textAlignment="center" />
+		</TableRow>
+		<TableRow android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="20.0dip">
+			<TextView android:id="@id/textView_AFC_80" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/IDS_BURNIN_TEXTVIEW_AFC_80" android:layout_weight="1.0" android:textAlignment="center" />
+			<TextView android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/IDS_BURNIN_TEXTVIEW_BEFORE_80" android:layout_weight="1.0" android:textAlignment="center" />
+			<TextView android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/IDS_BURNIN_TEXTVIEW_AFTER_80" android:layout_weight="1.0" android:textAlignment="center" />
+		</TableRow>
+		<TableRow android:layout_width="fill_parent" android:layout_height="fill_parent">
+			<ImageView android:id="@id/imageViewAFC_80" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="200.0dip" android:scaleType="fitCenter" android:layout_weight="1.0" android:layout_marginStart="30.0dip" android:layout_marginEnd="30.0dip" />
+			<ImageView android:id="@id/imageViewBefore_80" android:layout_width="0.0dip" android:layout_height="200.0dip" android:scaleType="fitCenter" android:layout_weight="1.0" android:layout_marginStart="30.0dip" android:layout_marginEnd="30.0dip" />
+			<ImageView android:id="@id/imageViewAfter_80" android:layout_width="0.0dip" android:layout_height="200.0dip" android:scaleType="fitCenter" android:layout_weight="1.0" android:layout_marginStart="30.0dip" android:layout_marginEnd="30.0dip" />
+		</TableRow>
+		<TableRow android:layout_width="fill_parent" android:layout_height="fill_parent">
+			<TextView android:id="@id/textView_AFC_80_JNDMax" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/IDS_BURNIN_JND_MAX" android:layout_weight="1.0" android:textAlignment="center" />
+			<TextView android:id="@id/textView_Before_80_JNDMax" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/IDS_BURNIN_JND_MAX" android:layout_weight="1.0" android:textAlignment="center" />
+			<TextView android:id="@id/textView_After_80_JNDMax" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/IDS_BURNIN_JND_MAX" android:layout_weight="1.0" android:textAlignment="center" />
+		</TableRow>
+		<TableRow android:layout_width="fill_parent" android:layout_height="fill_parent">
+			<TextView android:id="@id/textView_AFC_80_JND_H" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/IDS_BURNIN_JND_TOTAL_H" android:layout_weight="1.0" android:textAlignment="center" />
+			<TextView android:id="@id/textView_Before_80_JND_H" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/IDS_BURNIN_JND_TOTAL_H" android:layout_weight="1.0" android:textAlignment="center" />
+			<TextView android:id="@id/textView_After_80_JND_H" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/IDS_BURNIN_JND_TOTAL_H" android:layout_weight="1.0" android:textAlignment="center" />
+		</TableRow>
+		<TableRow android:layout_width="fill_parent" android:layout_height="fill_parent">
+			<TextView android:id="@id/textView_AFC_80_JND_V" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/IDS_BURNIN_JND_TOTAL_V" android:layout_weight="1.0" android:textAlignment="center" />
+			<TextView android:id="@id/textView_Before_80_JND_V" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/IDS_BURNIN_JND_TOTAL_V" android:layout_weight="1.0" android:textAlignment="center" />
+			<TextView android:id="@id/textView_After_80_JND_V" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/IDS_BURNIN_JND_TOTAL_V" android:layout_weight="1.0" android:textAlignment="center" />
+		</TableRow>
+	</TableLayout>
+</android.support.constraint.ConstraintLayout>

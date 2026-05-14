@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+	<group android:checkableBehavior="single">
+		<item android:id="@id/channel1" android:title="CH.1 (2.4G)" />
+		<item android:id="@id/channel2" android:title="CH.2 (2.4G)" />
+		<item android:id="@id/channel3" android:title="CH.3 (2.4G)" />
+		<item android:id="@id/channel4" android:title="CH.4 (2.4G)" />
+		<item android:id="@id/channel5" android:title="CH.5 (2.4G)" />
+		<item android:id="@id/channel6" android:title="CH.6 (2.4G)" />
+		<item android:id="@id/channel7" android:title="CH.7 (2.4G)" />
+		<item android:id="@id/channel8" android:title="CH.8 (2.4G)" />
+		<item android:id="@id/channel9" android:title="CH.9 (2.4G)" />
+		<item android:id="@id/channel10" android:title="CH.10 (2.4G)" />
+		<item android:id="@id/channel11" android:title="CH.11 (2.4G)" />
+		<item android:id="@id/channel12" android:title="CH.12 (2.4G)" />
+		<item android:id="@id/channel13" android:title="CH.13 (2.4G)" />
+		<item android:id="@id/channel36" android:title="CH.36 (5GHz)" />
+		<item android:id="@id/channel40" android:title="CH.40 (5GHz)" />
+		<item android:id="@id/channel44" android:title="CH.44 (5GHz)" />
+		<item android:id="@id/channel48" android:title="CH.48 (5GHz)" />
+		<item android:id="@id/channel52" android:title="CH.52 (5GHz)" />
+		<item android:id="@id/channel56" android:title="CH.56 (5GHz)" />
+		<item android:id="@id/channel60" android:title="CH.60 (5GHz)" />
+		<item android:id="@id/channel64" android:title="CH.64 (5GHz)" />
+		<item android:id="@id/channel149" android:title="CH.149 (5GHz, Default)" />
+		<item android:id="@id/channel153" android:title="CH.153 (5GHz)" />
+		<item android:id="@id/channel157" android:title="CH.157 (5GHz)" />
+		<item android:id="@id/channel161" android:title="CH.161 (5GHz)" />
+		<item android:id="@id/channel165" android:title="CH.165 (5GHz)" />
+	</group>
+</menu>

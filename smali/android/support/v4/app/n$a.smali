@@ -1,0 +1,45 @@
+.class Landroid/support/v4/app/n$a;
+.super Ljava/lang/Object;
+.source ""
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Landroid/support/v4/app/n;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x0
+    name = null
+.end annotation
+
+
+# instance fields
+.field final synthetic b:Landroid/support/v4/app/n;
+
+
+# direct methods
+.method constructor <init>(Landroid/support/v4/app/n;)V
+    .registers 2
+
+    iput-object p1, p0, Landroid/support/v4/app/n$a;->b:Landroid/support/v4/app/n;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public run()V
+    .registers 2
+
+    iget-object v0, p0, Landroid/support/v4/app/n$a;->b:Landroid/support/v4/app/n;
+
+    invoke-virtual {v0}, Landroid/support/v4/app/n;->o()Z
+
+    return-void
+.end method
