@@ -984,7 +984,7 @@
     :goto_2c1
     sput v3, Lb/a/a/a/b/a;->j:F
 
-    sput-boolean v7, Lb/a/a/a/b/a;->k:Z
+    sput-boolean v6, Lb/a/a/a/b/a;->k:Z
 
     sget-object p1, Lb/a/a/a/b/a;->l:[I
 
@@ -994,9 +994,11 @@
 
     sget-object p1, Lb/a/a/a/b/a;->m:[I
 
-    aput v5, p1, v6
+    const/16 v0, 0x3c
 
-    const/16 v0, 0x98
+    aput v0, p1, v6
+
+    const/16 v0, 0xbe
 
     aput v0, p1, v7
 
@@ -1058,9 +1060,13 @@
 
     sget-object p1, Lb/a/a/a/b/a;->m:[I
 
-    aput v12, p1, v6
+    const/16 v0, 0x3c
 
-    aput v12, p1, v7
+    aput v0, p1, v6
+
+    const/16 v0, 0x94
+
+    aput v0, p1, v7
 
     goto :goto_33b
 

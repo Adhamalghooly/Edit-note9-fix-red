@@ -1,0 +1,8 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "ZWlzhPEmCpLd6rkSTL4Ot"
+uri = "file://SecBurninProfiler_patched.zip"
+type = "unspecified"
+title = "SecBurninProfiler_patched.apk (rename to .apk after download)"
