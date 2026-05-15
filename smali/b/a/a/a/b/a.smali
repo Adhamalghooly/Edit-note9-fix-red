@@ -254,7 +254,7 @@
 
     const/16 v2, 0xb90
 
-    const v3, 0x3d4ccccd
+    const v3, 0x3cf5c28f
 
     const/16 v4, 0x5a0
 
@@ -1064,7 +1064,7 @@
 
     aput v0, p1, v6
 
-    const/16 v0, 0x94
+    const/16 v0, 0xc8
 
     aput v0, p1, v7
 

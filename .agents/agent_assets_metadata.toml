@@ -12,3 +12,9 @@ id = "cwrIM130NEvXUMvNjH4J_"
 uri = "file://SecBurninProfiler_modified_files.zip"
 type = "unspecified"
 title = "SecBurninProfiler_modified_files.zip"
+
+[[outputs]]
+id = "RwNMiRK9euodYei7oRzxr"
+uri = "file://SecBurninProfiler_3patches.zip"
+type = "unspecified"
+title = "SecBurninProfiler_3patches.zip — التعديلات الثلاث"
